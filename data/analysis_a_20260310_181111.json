@@ -1,0 +1,174 @@
+{
+  "timestamp": "2026-03-10T18:11:11.849145",
+  "market": "A股",
+  "market_stance": "激进买入（Aggressive Buy）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4123.138,
+      "change": 26.53570000000036,
+      "change_percent": 0.65,
+      "volume": 674922194,
+      "amount": 103642720.53
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14354.073,
+      "change": 286.5699999999997,
+      "change_percent": 2.04,
+      "volume": 73622290201,
+      "amount": 136146040.61
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3306.141,
+      "change": 97.5590000000002,
+      "change_percent": 3.04,
+      "volume": 23630427361,
+      "amount": 64490155.74
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 300,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sz002384",
+        "name": "东山精密",
+        "price": 108.06,
+        "change_percent": 10.0,
+        "amount_wan": 959979.37,
+        "amplitude": 6.98,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.845987"
+      },
+      {
+        "symbol": "sz000533",
+        "name": "顺钠股份",
+        "price": 17.66,
+        "change_percent": 7.88,
+        "amount_wan": 465604.11,
+        "amplitude": 7.94,
+        "orderbook_imbalance": 6.9,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846476"
+      },
+      {
+        "symbol": "sz300757",
+        "name": "罗博特科",
+        "price": 390.16,
+        "change_percent": 6.54,
+        "amount_wan": 331039.48,
+        "amplitude": 4.19,
+        "orderbook_imbalance": 2.19,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846960"
+      },
+      {
+        "symbol": "sz300395",
+        "name": "菲利华",
+        "price": 113.5,
+        "change_percent": 5.93,
+        "amount_wan": 404551.03,
+        "amplitude": 5.36,
+        "orderbook_imbalance": 19.47,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846610"
+      },
+      {
+        "symbol": "sz001309",
+        "name": "德明利",
+        "price": 294.81,
+        "change_percent": 5.29,
+        "amount_wan": 512814.45,
+        "amplitude": 6.64,
+        "orderbook_imbalance": 3.72,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846324"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sz001309",
+        "name": "德明利",
+        "price": 294.81,
+        "change_percent": 5.29,
+        "amount_wan": 512814.45,
+        "amplitude": 6.64,
+        "orderbook_imbalance": 3.72,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846324"
+      },
+      {
+        "symbol": "sz300395",
+        "name": "菲利华",
+        "price": 113.5,
+        "change_percent": 5.93,
+        "amount_wan": 404551.03,
+        "amplitude": 5.36,
+        "orderbook_imbalance": 19.47,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846610"
+      },
+      {
+        "symbol": "sz300757",
+        "name": "罗博特科",
+        "price": 390.16,
+        "change_percent": 6.54,
+        "amount_wan": 331039.48,
+        "amplitude": 4.19,
+        "orderbook_imbalance": 2.19,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846960"
+      },
+      {
+        "symbol": "sz000533",
+        "name": "顺钠股份",
+        "price": 17.66,
+        "change_percent": 7.88,
+        "amount_wan": 465604.11,
+        "amplitude": 7.94,
+        "orderbook_imbalance": 6.9,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.846476"
+      },
+      {
+        "symbol": "sz002384",
+        "name": "东山精密",
+        "price": 108.06,
+        "change_percent": 10.0,
+        "amount_wan": 959979.37,
+        "amplitude": 6.98,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "timestamp": "2026-03-10T18:11:11.845987"
+      }
+    ]
+  },
+  "risk_factors": [
+    "注意涨跌停与一字板风险（盘口可能失真）",
+    "警惕低成交额标的（滑点与出不来）",
+    "控制单票仓位与追高风险"
+  ]
+}

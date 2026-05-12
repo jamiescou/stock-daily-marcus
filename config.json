@@ -1,0 +1,99 @@
+{
+  "data_sources": {
+    "sina_finance": {
+      "base_url": "https://hq.sinajs.cn",
+      "rate_limit": 10,
+      "notes": "新浪财经实时数据API，支持A股实时行情，无需API key"
+    },
+    "eastmoney": {
+      "enabled": true,
+      "base_url": "http://push2.eastmoney.com",
+      "notes": "东方财富数据API，备用/扩展"
+    },
+    "tencent": {
+      "enabled": true,
+      "base_url": "http://qt.gtimg.cn",
+      "notes": "腾讯财经数据API，备用"
+    }
+  },
+  "market": "CN",
+  "symbols": [
+    "sh600519",
+    "sz000858",
+    "sh601318",
+    "sz000333",
+    "sh600036",
+    "sz002415",
+    "sh601888",
+    "sz300750",
+    "sh600276",
+    "sz000002",
+    "sh601398",
+    "sh600900",
+    "sz000651",
+    "sh601857",
+    "sh600028",
+    "sz002594",
+    "sh601012",
+    "sz300059",
+    "sh600887",
+    "sz000568",
+    "sh601166",
+    "sh600309"
+  ],
+  "indices": {
+    "main": [
+      "sh000001",
+      "sz399001",
+      "sz399006"
+    ],
+    "sector": [
+      "sh000016",
+      "sh000300",
+      "sz399005",
+      "sz399102"
+    ]
+  },
+  "technical_indicators": [
+    "pct_chg",
+    "amount",
+    "amplitude",
+    "orderbook_imbalance"
+  ],
+  "analysis_params": {
+    "win_probability_min": 20,
+    "win_probability_max": 85,
+    "amount_threshold_wan": 100000.0,
+    "change_threshold": 2.0,
+    "amplitude_threshold": 5.0,
+    "orderbook_imbalance_threshold": 1.5
+  },
+  "scan": {
+    "top_n_by_amount": 800,
+    "reversal_filter": {
+      "enabled": true,
+      "ret_20d_max": 0.0,
+      "pos_20d_max": 0.4,
+      "dd_20d_max": -6.0
+    }
+  },
+  "report": {
+    "format": "markdown",
+    "send_to": [
+      "feishu"
+    ],
+    "schedule": "0 9 * * 1-5",
+    "timezone": "Asia/Shanghai",
+    "trading_hours": {
+      "morning": "09:30-11:30",
+      "afternoon": "13:00-15:00"
+    }
+  },
+  "risk_management": {
+    "max_position_size": 0.1,
+    "stop_loss": 0.05,
+    "take_profit": 0.1,
+    "max_drawdown": 0.1,
+    "circuit_breaker": 0.07
+  }
+}

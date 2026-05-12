@@ -1,0 +1,8 @@
+{
+  "webhook_url": "https://open.feishu.cn/open-apis/bot/v2/hook/xxxxxxxxxxxxxxxx",
+  "user_id": "ou_xxxxxxxxxxxxxxxx",
+  "enabled": true,
+  "message_type": "interactive",
+  "retry_times": 3,
+  "notes": "如何配置：\n1. 在飞书中创建自定义机器人\n2. 获取 webhook_url\n3. 获取要发送的用户 ID\n4. 复制此文件为 feishu_config.json\n5. 填入实际值"
+}

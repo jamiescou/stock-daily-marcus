@@ -1,0 +1,234 @@
+{
+  "timestamp": "2026-03-11T09:31:39.052688",
+  "market": "A股",
+  "market_stance": "持币观望（Hold / Cash）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4123.6663,
+      "change": 0.5282999999999447,
+      "change_percent": 0.01,
+      "volume": 6451073,
+      "amount": 805167.77
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14373.739,
+      "change": 19.665999999999258,
+      "change_percent": 0.14,
+      "volume": 686787331,
+      "amount": 1196662.72
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3318.413,
+      "change": 12.271999999999935,
+      "change_percent": 0.37,
+      "volume": 158474213,
+      "amount": 458297.36
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sz002445",
+        "name": "中南文化",
+        "price": 3.71,
+        "change_percent": 10.09,
+        "amount_wan": 439.93,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 68,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；买盘占优；综合评分良好，择机参与；20日涨跌36.9%；20日位置1.0",
+        "history": {
+          "ret_5d": 25.76,
+          "ret_20d": 36.9,
+          "dd_20d": -5.76,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:31:32.288567"
+      },
+      {
+        "symbol": "sh601700",
+        "name": "风范股份",
+        "price": 6.9,
+        "change_percent": 10.05,
+        "amount_wan": 4963.89,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 68,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；买盘占优；综合评分良好，择机参与；20日涨跌21.48%；20日位置1.0",
+        "history": {
+          "ret_5d": 16.36,
+          "ret_20d": 21.48,
+          "dd_20d": -6.53,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:29:38.172315"
+      },
+      {
+        "symbol": "sz002248",
+        "name": "华东数控",
+        "price": 15.58,
+        "change_percent": 10.03,
+        "amount_wan": 3636.81,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 68,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；买盘占优；综合评分良好，择机参与；20日涨跌26.05%；20日位置1.0",
+        "history": {
+          "ret_5d": 15.75,
+          "ret_20d": 26.05,
+          "dd_20d": -11.17,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:29:41.503161"
+      },
+      {
+        "symbol": "sh605268",
+        "name": "王力安防",
+        "price": 18.55,
+        "change_percent": 10.02,
+        "amount_wan": 1516.09,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 68,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；买盘占优；综合评分良好，择机参与；20日涨跌70.34%；20日位置1.0",
+        "history": {
+          "ret_5d": 61.02,
+          "ret_20d": 70.34,
+          "dd_20d": -8.8,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:30:02.061220"
+      },
+      {
+        "symbol": "sh603803",
+        "name": "瑞斯康达",
+        "price": 12.1,
+        "change_percent": 10.0,
+        "amount_wan": 2249.03,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 999.0,
+        "win_probability": 68,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；买盘占优；综合评分良好，择机参与；20日涨跌18.74%；20日位置1.0",
+        "history": {
+          "ret_5d": 23.09,
+          "ret_20d": 18.74,
+          "dd_20d": -6.56,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:29:49.518713"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sz002444",
+        "name": "巨星科技",
+        "price": 34.16,
+        "change_percent": 4.62,
+        "amount_wan": 1593.22,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 2.65,
+        "win_probability": 64,
+        "signal": "观望",
+        "analysis": "涨幅2-5%，动量偏强；成交额偏低，容量一般；买盘占优；综合评分一般，等待确认；20日涨跌-4.45%；20日位置0.364",
+        "history": {
+          "ret_5d": 4.11,
+          "ret_20d": -4.45,
+          "dd_20d": -13.54,
+          "pos_20d": 0.364
+        },
+        "timestamp": "2026-03-11T09:29:59.573428"
+      },
+      {
+        "symbol": "sh605598",
+        "name": "上海港湾",
+        "price": 54.87,
+        "change_percent": 6.07,
+        "amount_wan": 639.24,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 0.1,
+        "win_probability": 63,
+        "signal": "观望",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；卖压偏重；综合评分一般，等待确认；20日涨跌-14.59%；20日位置0.205",
+        "history": {
+          "ret_5d": 3.68,
+          "ret_20d": -14.59,
+          "dd_20d": -21.4,
+          "pos_20d": 0.205
+        },
+        "timestamp": "2026-03-11T09:30:59.232827"
+      },
+      {
+        "symbol": "sz003041",
+        "name": "真爱美家",
+        "price": 57.0,
+        "change_percent": 5.59,
+        "amount_wan": 852.15,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 0.15,
+        "win_probability": 63,
+        "signal": "观望",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；卖压偏重；综合评分一般，等待确认；20日涨跌-11.57%；20日位置0.389",
+        "history": {
+          "ret_5d": 9.85,
+          "ret_20d": -11.57,
+          "dd_20d": -20.2,
+          "pos_20d": 0.389
+        },
+        "timestamp": "2026-03-11T09:30:36.121194"
+      },
+      {
+        "symbol": "sz001270",
+        "name": "*ST铖昌",
+        "price": 123.66,
+        "change_percent": 2.04,
+        "amount_wan": 1545.75,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 1.05,
+        "win_probability": 61,
+        "signal": "观望",
+        "analysis": "涨幅2-5%，动量偏强；成交额偏低，容量一般；综合评分一般，等待确认；20日涨跌-21.88%；20日位置0.191",
+        "history": {
+          "ret_5d": -0.02,
+          "ret_20d": -21.88,
+          "dd_20d": -27.06,
+          "pos_20d": 0.191
+        },
+        "timestamp": "2026-03-11T09:30:01.341529"
+      },
+      {
+        "symbol": "sh603039",
+        "name": "泛微网络",
+        "price": 44.55,
+        "change_percent": 0.72,
+        "amount_wan": 485.6,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 3.72,
+        "win_probability": 59,
+        "signal": "观望",
+        "analysis": "小幅上涨，动量温和；成交额偏低，容量一般；买盘占优；综合评分一般，等待确认；20日涨跌-29.74%；20日位置0.107",
+        "history": {
+          "ret_5d": 5.3,
+          "ret_20d": -29.74,
+          "dd_20d": -33.32,
+          "pos_20d": 0.107
+        },
+        "timestamp": "2026-03-11T09:31:24.357218"
+      }
+    ]
+  },
+  "risk_factors": [
+    "注意涨跌停与一字板风险（盘口可能失真）",
+    "警惕低成交额标的（滑点与出不来）",
+    "控制单票仓位与追高风险"
+  ]
+}

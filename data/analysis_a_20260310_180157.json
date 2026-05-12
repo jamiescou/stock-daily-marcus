@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-03-10T18:01:57.618032",
+  "market": "A股",
+  "market_stance": "激进买入（Aggressive Buy）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4123.138,
+      "change": 26.53570000000036,
+      "change_percent": 0.65,
+      "volume": 674922194,
+      "amount": 103642720.53
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14354.073,
+      "change": 286.5699999999997,
+      "change_percent": 2.04,
+      "volume": 73622290201,
+      "amount": 136146040.61
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3306.141,
+      "change": 97.5590000000002,
+      "change_percent": 3.04,
+      "volume": 23630427361,
+      "amount": 64490155.74
+    }
+  },
+  "top_5_stocks": [
+    {
+      "symbol": "sz300750",
+      "name": "宁德时代",
+      "price": 376.3,
+      "change_percent": 5.26,
+      "amount_wan": 1904908.05,
+      "amplitude": 3.71,
+      "orderbook_imbalance": 0.02,
+      "win_probability": 75,
+      "signal": "关注",
+      "analysis": "涨幅>5%，短线动量强；成交额放大，流动性/关注度高；卖压偏重（盘口偏空）；综合评分良好，择机参与",
+      "timestamp": "2026-03-10T18:01:57.617825"
+    },
+    {
+      "symbol": "sz300059",
+      "name": "东方财富",
+      "price": 21.36,
+      "change_percent": 0.61,
+      "amount_wan": 344617.91,
+      "amplitude": 1.41,
+      "orderbook_imbalance": 3.26,
+      "win_probability": 69,
+      "signal": "关注",
+      "analysis": "小幅上涨，动量温和；成交额放大，流动性/关注度高；买盘占优（盘口偏多）；综合评分良好，择机参与",
+      "timestamp": "2026-03-10T18:01:57.617975"
+    },
+    {
+      "symbol": "sh600519",
+      "name": "贵州茅台",
+      "price": 1401.88,
+      "change_percent": 0.35,
+      "amount_wan": 345780.89,
+      "amplitude": 0.82,
+      "orderbook_imbalance": 1.19,
+      "win_probability": 66,
+      "signal": "关注",
+      "analysis": "小幅上涨，动量温和；成交额放大，流动性/关注度高；综合评分良好，择机参与",
+      "timestamp": "2026-03-10T18:01:57.617710"
+    },
+    {
+      "symbol": "sz000858",
+      "name": "五 粮 液",
+      "price": 102.05,
+      "change_percent": 0.52,
+      "amount_wan": 113937.09,
+      "amplitude": 0.62,
+      "orderbook_imbalance": 73.44,
+      "win_probability": 66,
+      "signal": "关注",
+      "analysis": "小幅上涨，动量温和；买盘占优（盘口偏多）；综合评分良好，择机参与",
+      "timestamp": "2026-03-10T18:01:57.617741"
+    },
+    {
+      "symbol": "sh601888",
+      "name": "中国中免",
+      "price": 75.4,
+      "change_percent": 0.4,
+      "amount_wan": 135516.29,
+      "amplitude": 2.0,
+      "orderbook_imbalance": 4.27,
+      "win_probability": 66,
+      "signal": "关注",
+      "analysis": "小幅上涨，动量温和；买盘占优（盘口偏多）；综合评分良好，择机参与",
+      "timestamp": "2026-03-10T18:01:57.617803"
+    }
+  ],
+  "risk_factors": [
+    "注意涨跌停与一字板风险（盘口可能失真）",
+    "关注政策与消息面扰动（A股波动可能放大）",
+    "控制单票仓位与追高风险"
+  ]
+}

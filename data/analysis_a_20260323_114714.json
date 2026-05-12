@@ -1,0 +1,152 @@
+{
+  "timestamp": "2026-03-23T11:47:14.441730",
+  "market": "A股",
+  "market_stance": "持币观望（Hold / Cash）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 3858.1789,
+      "change": -98.8738000000003,
+      "change_percent": -2.5,
+      "volume": 473602375,
+      "amount": 64577896.23
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 13515.127,
+      "change": -351.0749999999989,
+      "change_percent": -2.53,
+      "volume": 50015558744,
+      "amount": 81379649.19
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3270.158,
+      "change": -81.94500000000016,
+      "change_percent": -2.44,
+      "volume": 13851014275,
+      "amount": 37218238.94
+    }
+  },
+  "universe_size": 5491,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sh600481",
+        "name": "双良节能",
+        "price": 7.3,
+        "change_percent": 6.26,
+        "amount_wan": 108326.53,
+        "amplitude": 7.71,
+        "orderbook_imbalance": 4.02,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-23T11:46:08.912231"
+      },
+      {
+        "symbol": "sz000973",
+        "name": "佛塑科技",
+        "price": 16.68,
+        "change_percent": 6.04,
+        "amount_wan": 112965.97,
+        "amplitude": 11.95,
+        "orderbook_imbalance": 1.8,
+        "win_probability": 75,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；振幅大，波动高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-23T11:46:08.023617"
+      },
+      {
+        "symbol": "sh603619",
+        "name": "中曼石油",
+        "price": 36.09,
+        "change_percent": 5.9,
+        "amount_wan": 112842.24,
+        "amplitude": 8.22,
+        "orderbook_imbalance": 1.71,
+        "win_probability": 75,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-23T11:46:08.046147"
+      },
+      {
+        "symbol": "sz300751",
+        "name": "迈为股份",
+        "price": 284.96,
+        "change_percent": 4.15,
+        "amount_wan": 428734.56,
+        "amplitude": 11.88,
+        "orderbook_imbalance": 1.78,
+        "win_probability": 74,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；成交额放大，资金关注度高；振幅大，波动高；买盘占优；综合评分良好，择机参与",
+        "history": {},
+        "timestamp": "2026-03-23T11:45:48.284687"
+      },
+      {
+        "symbol": "sh601666",
+        "name": "平煤股份",
+        "price": 8.83,
+        "change_percent": 7.16,
+        "amount_wan": 67846.6,
+        "amplitude": 6.31,
+        "orderbook_imbalance": 1.93,
+        "win_probability": 73,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分良好，择机参与",
+        "history": {},
+        "timestamp": "2026-03-23T11:46:32.289257"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sh601899",
+        "name": "紫金矿业",
+        "price": 30.85,
+        "change_percent": -2.53,
+        "amount_wan": 984726.11,
+        "amplitude": 4.87,
+        "orderbook_imbalance": 2.45,
+        "win_probability": 58,
+        "signal": "观望",
+        "analysis": "回撤偏大，注意风险；成交额放大，资金关注度高；买盘占优；综合评分一般，等待确认；20日涨跌-18.34%；20日位置0.0",
+        "history": {
+          "ret_5d": -11.22,
+          "ret_20d": -18.34,
+          "dd_20d": -24.33,
+          "pos_20d": 0.0
+        },
+        "timestamp": "2026-03-23T11:45:46.352061"
+      },
+      {
+        "symbol": "sz300054",
+        "name": "鼎龙股份",
+        "price": 42.71,
+        "change_percent": -6.28,
+        "amount_wan": 90875.59,
+        "amplitude": 4.74,
+        "orderbook_imbalance": 4.5,
+        "win_probability": 47,
+        "signal": "回避",
+        "analysis": "回撤偏大，注意风险；买盘占优；综合评分一般，等待确认；20日涨跌-6.23%；20日位置0.191",
+        "history": {
+          "ret_5d": -8.76,
+          "ret_20d": -6.23,
+          "dd_20d": -12.07,
+          "pos_20d": 0.191
+        },
+        "timestamp": "2026-03-23T11:46:15.476998"
+      }
+    ]
+  },
+  "risk_factors": [
+    "已自动剔除 ST/*ST、涨停或接近涨停后难成交标的",
+    "已提高流动性要求，但盘中仍需警惕滑点与冲高回落",
+    "控制单票仓位，避免在 8% 以上涨幅位置追高"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "timestamp": "2026-03-15T13:06:42.887844",
+  "market": "A股",
+  "market_stance": "持币观望（Hold / Cash）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4095.4485,
+      "change": -33.6541000000002,
+      "change_percent": -0.82,
+      "volume": 792054764,
+      "amount": 106391816.94
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14280.78,
+      "change": -94.09099999999853,
+      "change_percent": -0.65,
+      "volume": 77422569126,
+      "amount": 133639902.99
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3310.278,
+      "change": -7.244000000000142,
+      "change_percent": -0.22,
+      "volume": 22655297449,
+      "amount": 57640724.31
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sz001301",
+        "name": "尚太科技",
+        "price": 86.66,
+        "change_percent": 6.46,
+        "amount_wan": 147251.95,
+        "amplitude": 6.76,
+        "orderbook_imbalance": 3.17,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-15T13:06:21.133907"
+      },
+      {
+        "symbol": "sh600930",
+        "name": "华电新能",
+        "price": 6.76,
+        "change_percent": 5.3,
+        "amount_wan": 515609.76,
+        "amplitude": 11.21,
+        "orderbook_imbalance": 0.98,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；振幅大，波动高；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-15T13:06:06.416903"
+      },
+      {
+        "symbol": "sz000912",
+        "name": "泸天化",
+        "price": 6.02,
+        "change_percent": 7.5,
+        "amount_wan": 134984.5,
+        "amplitude": 9.29,
+        "orderbook_imbalance": 2.92,
+        "win_probability": 75,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-15T13:06:23.215271"
+      },
+      {
+        "symbol": "sz000777",
+        "name": "中核科技",
+        "price": 26.84,
+        "change_percent": 6.93,
+        "amount_wan": 134317.16,
+        "amplitude": 9.72,
+        "orderbook_imbalance": 4.92,
+        "win_probability": 75,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-15T13:06:23.480558"
+      },
+      {
+        "symbol": "sz002213",
+        "name": "大为股份",
+        "price": 28.38,
+        "change_percent": 6.41,
+        "amount_wan": 140885.32,
+        "amplitude": 10.91,
+        "orderbook_imbalance": 2.38,
+        "win_probability": 75,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；振幅大，波动高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-15T13:06:22.189082"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sz300308",
+        "name": "中际旭创",
+        "price": 542.02,
+        "change_percent": 1.35,
+        "amount_wan": 1148322.41,
+        "amplitude": 4.46,
+        "orderbook_imbalance": 1.56,
+        "win_probability": 71,
+        "signal": "关注",
+        "analysis": "小幅上涨，动量温和；成交额放大，资金关注度高；买盘占优；综合评分良好，择机参与；20日涨跌-3.55%；20日位置0.347",
+        "history": {
+          "ret_5d": -0.63,
+          "ret_20d": -3.55,
+          "dd_20d": -8.08,
+          "pos_20d": 0.347
+        },
+        "timestamp": "2026-03-15T13:06:04.012111"
+      },
+      {
+        "symbol": "sh603993",
+        "name": "洛阳钼业",
+        "price": 19.76,
+        "change_percent": -4.36,
+        "amount_wan": 711008.81,
+        "amplitude": 4.89,
+        "orderbook_imbalance": 2.69,
+        "win_probability": 58,
+        "signal": "观望",
+        "analysis": "回撤偏大，注意风险；成交额放大，资金关注度高；买盘占优；综合评分一般，等待确认；20日涨跌-10.87%；20日位置0.0",
+        "history": {
+          "ret_5d": -10.26,
+          "ret_20d": -10.87,
+          "dd_20d": -20.32,
+          "pos_20d": 0.0
+        },
+        "timestamp": "2026-03-15T13:06:05.043560"
+      },
+      {
+        "symbol": "sh601899",
+        "name": "紫金矿业",
+        "price": 35.77,
+        "change_percent": -2.67,
+        "amount_wan": 894523.05,
+        "amplitude": 3.65,
+        "orderbook_imbalance": 1.51,
+        "win_probability": 58,
+        "signal": "观望",
+        "analysis": "回撤偏大，注意风险；成交额放大，资金关注度高；买盘占优；综合评分一般，等待确认；20日涨跌-4.49%；20日位置0.0",
+        "history": {
+          "ret_5d": -3.58,
+          "ret_20d": -4.49,
+          "dd_20d": -12.26,
+          "pos_20d": 0.0
+        },
+        "timestamp": "2026-03-15T13:06:04.267499"
+      }
+    ]
+  },
+  "risk_factors": [
+    "已自动剔除 ST/*ST、涨停或接近涨停后难成交标的",
+    "已提高流动性要求，但盘中仍需警惕滑点与冲高回落",
+    "控制单票仓位，避免在 8% 以上涨幅位置追高"
+  ]
+}

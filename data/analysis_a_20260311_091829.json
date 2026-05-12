@@ -1,0 +1,84 @@
+{
+  "timestamp": "2026-03-11T09:18:29.397727",
+  "market": "A股",
+  "market_stance": "持币观望（Hold / Cash）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4123.138,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "volume": 0,
+      "amount": 0.0
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 3,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sh603056",
+        "name": "德邦股份",
+        "price": 18.85,
+        "change_percent": 0.0,
+        "amount_wan": 0.0,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 1.0,
+        "win_probability": 57,
+        "signal": "观望",
+        "analysis": "成交额偏低，容量一般；综合评分一般，等待确认；20日涨跌34.64%；20日位置0.998",
+        "history": {
+          "ret_5d": 34.26,
+          "ret_20d": 34.64,
+          "dd_20d": -3.6,
+          "pos_20d": 0.998
+        },
+        "timestamp": "2026-03-11T09:18:29.397681"
+      },
+      {
+        "symbol": "sh600735",
+        "name": "ST新华锦",
+        "price": 6.73,
+        "change_percent": 0.0,
+        "amount_wan": 0.0,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 1.0,
+        "win_probability": 57,
+        "signal": "观望",
+        "analysis": "成交额偏低，容量一般；综合评分一般，等待确认；20日涨跌19.75%；20日位置0.91",
+        "history": {
+          "ret_5d": 2.44,
+          "ret_20d": 19.75,
+          "dd_20d": -11.84,
+          "pos_20d": 0.91
+        },
+        "timestamp": "2026-03-11T09:18:29.110319"
+      },
+      {
+        "symbol": "sh601555",
+        "name": "东吴证券",
+        "price": 9.29,
+        "change_percent": 0.0,
+        "amount_wan": 0.0,
+        "amplitude": 0.0,
+        "orderbook_imbalance": 1.0,
+        "win_probability": 57,
+        "signal": "观望",
+        "analysis": "成交额偏低，容量一般；综合评分一般，等待确认；20日涨跌-1.28%；20日位置0.2",
+        "history": {
+          "ret_5d": -1.48,
+          "ret_20d": -1.28,
+          "dd_20d": -4.16,
+          "pos_20d": 0.2
+        },
+        "timestamp": "2026-03-11T09:18:29.338056"
+      }
+    ],
+    "reversal": []
+  },
+  "risk_factors": [
+    "注意涨跌停与一字板风险（盘口可能失真）",
+    "警惕低成交额标的（滑点与出不来）",
+    "控制单票仓位与追高风险"
+  ]
+}

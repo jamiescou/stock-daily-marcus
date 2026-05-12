@@ -1,0 +1,234 @@
+{
+  "timestamp": "2026-03-12T18:44:35.456198",
+  "market": "A股",
+  "market_stance": "持币观望（Hold / Cash）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4129.1026,
+      "change": -4.330500000000029,
+      "change_percent": -0.1,
+      "volume": 786151182,
+      "amount": 107821532.98
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14374.871,
+      "change": -90.53900000000067,
+      "change_percent": -0.63,
+      "volume": 76880514232,
+      "amount": 136368263.68
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3317.522,
+      "change": -32.00700000000006,
+      "change_percent": -0.96,
+      "volume": 22542505817,
+      "amount": 59608041.6
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sz300468",
+        "name": "四方精创",
+        "price": 38.35,
+        "change_percent": 5.85,
+        "amount_wan": 352027.06,
+        "amplitude": 6.79,
+        "orderbook_imbalance": 8.56,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高；20日涨跌14.82%；20日位置1.0",
+        "history": {
+          "ret_5d": 8.06,
+          "ret_20d": 14.82,
+          "dd_20d": -4.26,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-12T18:43:18.855930"
+      },
+      {
+        "symbol": "sz000938",
+        "name": "紫光股份",
+        "price": 26.52,
+        "change_percent": 5.11,
+        "amount_wan": 555584.24,
+        "amplitude": 10.9,
+        "orderbook_imbalance": 1.55,
+        "win_probability": 79,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；振幅大，波动高；买盘占优；综合评分强，>5% 概率更高；20日涨跌6.89%；20日位置1.0",
+        "history": {
+          "ret_5d": 10.04,
+          "ret_20d": 6.89,
+          "dd_20d": -9.21,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-12T18:43:11.013426"
+      },
+      {
+        "symbol": "sh600330",
+        "name": "天通股份",
+        "price": 19.19,
+        "change_percent": 5.04,
+        "amount_wan": 464707.46,
+        "amplitude": 8.37,
+        "orderbook_imbalance": 3.38,
+        "win_probability": 79,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高；20日涨跌13.28%；20日位置1.0",
+        "history": {
+          "ret_5d": 13.75,
+          "ret_20d": 13.28,
+          "dd_20d": -14.39,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-12T18:43:14.554176"
+      },
+      {
+        "symbol": "sh600126",
+        "name": "杭钢股份",
+        "price": 9.68,
+        "change_percent": 6.73,
+        "amount_wan": 376377.87,
+        "amplitude": 10.03,
+        "orderbook_imbalance": 1.37,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；振幅大，波动高；综合评分强，>5% 概率更高；20日涨跌12.43%；20日位置0.835",
+        "history": {
+          "ret_5d": 10.13,
+          "ret_20d": 12.43,
+          "dd_20d": -11.57,
+          "pos_20d": 0.835
+        },
+        "timestamp": "2026-03-12T18:43:18.099300"
+      },
+      {
+        "symbol": "sh688548",
+        "name": "广钢气体",
+        "price": 26.45,
+        "change_percent": 6.61,
+        "amount_wan": 100109.64,
+        "amplitude": 9.88,
+        "orderbook_imbalance": 4.17,
+        "win_probability": 75,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高；20日涨跌31.2%；20日位置0.897",
+        "history": {
+          "ret_5d": 0.53,
+          "ret_20d": 31.2,
+          "dd_20d": -8.69,
+          "pos_20d": 0.897
+        },
+        "timestamp": "2026-03-12T18:44:11.159090"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sz300759",
+        "name": "康龙化成",
+        "price": 28.37,
+        "change_percent": 4.42,
+        "amount_wan": 168484.96,
+        "amplitude": 4.82,
+        "orderbook_imbalance": 8.11,
+        "win_probability": 72,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；买盘占优；综合评分良好，择机参与；20日涨跌-6.59%；20日位置0.359",
+        "history": {
+          "ret_5d": 5.46,
+          "ret_20d": -6.59,
+          "dd_20d": -13.2,
+          "pos_20d": 0.359
+        },
+        "timestamp": "2026-03-12T18:43:42.324160"
+      },
+      {
+        "symbol": "sh600346",
+        "name": "恒力石化",
+        "price": 22.48,
+        "change_percent": 2.18,
+        "amount_wan": 179905.93,
+        "amplitude": 8.14,
+        "orderbook_imbalance": 2.32,
+        "win_probability": 71,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；买盘占优；综合评分良好，择机参与；20日涨跌-9.54%；20日位置0.107",
+        "history": {
+          "ret_5d": -11.43,
+          "ret_20d": -9.54,
+          "dd_20d": -16.98,
+          "pos_20d": 0.107
+        },
+        "timestamp": "2026-03-12T18:43:40.084816"
+      },
+      {
+        "symbol": "sz300315",
+        "name": "掌趣科技",
+        "price": 5.66,
+        "change_percent": 7.81,
+        "amount_wan": 164848.6,
+        "amplitude": 8.76,
+        "orderbook_imbalance": 0.52,
+        "win_probability": 71,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；卖压偏重；综合评分良好，择机参与；20日涨跌-4.71%；20日位置0.387",
+        "history": {
+          "ret_5d": 8.43,
+          "ret_20d": -4.71,
+          "dd_20d": -21.08,
+          "pos_20d": 0.387
+        },
+        "timestamp": "2026-03-12T18:43:43.443234"
+      },
+      {
+        "symbol": "sh601615",
+        "name": "明阳智能",
+        "price": 22.03,
+        "change_percent": 4.71,
+        "amount_wan": 257057.45,
+        "amplitude": 10.55,
+        "orderbook_imbalance": 0.9,
+        "win_probability": 69,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；成交额放大，资金关注度高；振幅大，波动高；综合评分良好，择机参与；20日涨跌-14.78%；20日位置0.38",
+        "history": {
+          "ret_5d": 9.6,
+          "ret_20d": -14.78,
+          "dd_20d": -23.83,
+          "pos_20d": 0.38
+        },
+        "timestamp": "2026-03-12T18:43:27.310931"
+      },
+      {
+        "symbol": "sz002050",
+        "name": "三花智控",
+        "price": 48.78,
+        "change_percent": 1.18,
+        "amount_wan": 436315.75,
+        "amplitude": 2.41,
+        "orderbook_imbalance": 1.55,
+        "win_probability": 69,
+        "signal": "关注",
+        "analysis": "小幅上涨，动量温和；成交额放大，资金关注度高；买盘占优；综合评分良好，择机参与；20日涨跌-5.57%；20日位置0.319",
+        "history": {
+          "ret_5d": 2.5,
+          "ret_20d": -5.57,
+          "dd_20d": -12.9,
+          "pos_20d": 0.319
+        },
+        "timestamp": "2026-03-12T18:43:15.178331"
+      }
+    ]
+  },
+  "risk_factors": [
+    "已自动剔除 ST/*ST、涨停或接近涨停后难成交标的",
+    "已提高流动性要求，但盘中仍需警惕滑点与冲高回落",
+    "控制单票仓位，避免在 8% 以上涨幅位置追高"
+  ]
+}

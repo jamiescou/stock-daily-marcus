@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-03-18T17:03:25.289014",
+  "market": "A股",
+  "market_stance": "激进买入（Aggressive Buy）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4062.9844,
+      "change": 13.077099999999973,
+      "change_percent": 0.32,
+      "volume": 623873102,
+      "amount": 87632749.14
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14187.796,
+      "change": 148.0660000000007,
+      "change_percent": 1.05,
+      "volume": 66605559837,
+      "amount": 116973613.94
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3346.365,
+      "change": 66.30599999999959,
+      "change_percent": 2.02,
+      "volume": 19370269368,
+      "amount": 53987547.98
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sz002335",
+        "name": "科华数据",
+        "price": 66.5,
+        "change_percent": 7.41,
+        "amount_wan": 310081.73,
+        "amplitude": 6.83,
+        "orderbook_imbalance": 7.41,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-18T17:03:03.325180"
+      },
+      {
+        "symbol": "sh600879",
+        "name": "航天电子",
+        "price": 22.89,
+        "change_percent": 5.19,
+        "amount_wan": 471946.4,
+        "amplitude": 6.02,
+        "orderbook_imbalance": 1.65,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-18T17:03:00.683336"
+      },
+      {
+        "symbol": "sh603986",
+        "name": "兆易创新",
+        "price": 311.25,
+        "change_percent": 5.15,
+        "amount_wan": 1299556.66,
+        "amplitude": 3.95,
+        "orderbook_imbalance": 8.62,
+        "win_probability": 80,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-18T17:02:58.487228"
+      },
+      {
+        "symbol": "sz000938",
+        "name": "紫光股份",
+        "price": 26.3,
+        "change_percent": 7.57,
+        "amount_wan": 348702.92,
+        "amplitude": 9.33,
+        "orderbook_imbalance": 6.45,
+        "win_probability": 79,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-18T17:03:02.077233"
+      },
+      {
+        "symbol": "sz002837",
+        "name": "英维克",
+        "price": 106.68,
+        "change_percent": 5.33,
+        "amount_wan": 627662.68,
+        "amplitude": 5.86,
+        "orderbook_imbalance": 1.46,
+        "win_probability": 77,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-18T17:02:59.334053"
+      }
+    ],
+    "reversal": []
+  },
+  "risk_factors": [
+    "已自动剔除 ST/*ST、涨停或接近涨停后难成交标的",
+    "已提高流动性要求，但盘中仍需警惕滑点与冲高回落",
+    "控制单票仓位，避免在 8% 以上涨幅位置追高"
+  ]
+}

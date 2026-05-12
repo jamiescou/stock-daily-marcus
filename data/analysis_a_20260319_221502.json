@@ -1,0 +1,195 @@
+{
+  "timestamp": "2026-03-19T22:15:02.018471",
+  "market": "A股",
+  "market_stance": "持币观望（Hold / Cash）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4006.5523,
+      "change": -56.43209999999999,
+      "change_percent": -1.39,
+      "volume": 667255422,
+      "amount": 93526495.61
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 13901.567,
+      "change": -286.2290000000012,
+      "change_percent": -2.02,
+      "volume": 67934101768,
+      "amount": 117570407.77
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3309.103,
+      "change": -37.261999999999716,
+      "change_percent": -1.11,
+      "volume": 19915356248,
+      "amount": 54174896.11
+    }
+  },
+  "universe_size": 5490,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sh603393",
+        "name": "新天然气",
+        "price": 41.93,
+        "change_percent": 6.15,
+        "amount_wan": 141509.73,
+        "amplitude": 7.44,
+        "orderbook_imbalance": 4.11,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-19T22:14:50.192067"
+      },
+      {
+        "symbol": "sz300191",
+        "name": "潜能恒信",
+        "price": 42.45,
+        "change_percent": 5.39,
+        "amount_wan": 180362.81,
+        "amplitude": 7.0,
+        "orderbook_imbalance": 42.58,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-19T22:14:48.180467"
+      },
+      {
+        "symbol": "sh688766",
+        "name": "普冉股份",
+        "price": 293.0,
+        "change_percent": 5.33,
+        "amount_wan": 326100.48,
+        "amplitude": 17.81,
+        "orderbook_imbalance": 17.46,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；振幅大，波动高；买盘占优；综合评分强，>5% 概率更高",
+        "history": {},
+        "timestamp": "2026-03-19T22:14:44.697079"
+      },
+      {
+        "symbol": "sh600938",
+        "name": "中国海油",
+        "price": 42.24,
+        "change_percent": 5.86,
+        "amount_wan": 566572.06,
+        "amplitude": 4.01,
+        "orderbook_imbalance": 0.47,
+        "win_probability": 75,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；卖压偏重；综合评分良好，择机参与；20日涨跌21.27%；20日位置0.87",
+        "history": {
+          "ret_5d": -1.77,
+          "ret_20d": 21.27,
+          "dd_20d": -8.09,
+          "pos_20d": 0.87
+        },
+        "timestamp": "2026-03-19T22:14:43.072079"
+      },
+      {
+        "symbol": "sz002565",
+        "name": "顺灏股份",
+        "price": 17.16,
+        "change_percent": 5.86,
+        "amount_wan": 546636.49,
+        "amplitude": 5.98,
+        "orderbook_imbalance": 0.03,
+        "win_probability": 75,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；卖压偏重；综合评分良好，择机参与",
+        "history": {},
+        "timestamp": "2026-03-19T22:14:43.340656"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sz300017",
+        "name": "网宿科技",
+        "price": 18.63,
+        "change_percent": 0.92,
+        "amount_wan": 566025.4,
+        "amplitude": 6.55,
+        "orderbook_imbalance": 1.75,
+        "win_probability": 71,
+        "signal": "关注",
+        "analysis": "小幅上涨，动量温和；成交额放大，资金关注度高；买盘占优；综合评分良好，择机参与；20日涨跌-8.9%；20日位置0.308",
+        "history": {
+          "ret_5d": -2.36,
+          "ret_20d": -8.9,
+          "dd_20d": -24.96,
+          "pos_20d": 0.308
+        },
+        "timestamp": "2026-03-19T22:14:43.206432"
+      },
+      {
+        "symbol": "sh688008",
+        "name": "澜起科技",
+        "price": 149.68,
+        "change_percent": -2.56,
+        "amount_wan": 577171.01,
+        "amplitude": 3.13,
+        "orderbook_imbalance": 2.18,
+        "win_probability": 58,
+        "signal": "观望",
+        "analysis": "回撤偏大，注意风险；成交额放大，资金关注度高；买盘占优；综合评分一般，等待确认；20日涨跌-11.9%；20日位置0.113",
+        "history": {
+          "ret_5d": 1.24,
+          "ret_20d": -11.9,
+          "dd_20d": -16.1,
+          "pos_20d": 0.113
+        },
+        "timestamp": "2026-03-19T22:14:42.864223"
+      },
+      {
+        "symbol": "sh603993",
+        "name": "洛阳钼业",
+        "price": 17.85,
+        "change_percent": -8.04,
+        "amount_wan": 896584.8,
+        "amplitude": 6.23,
+        "orderbook_imbalance": 1.12,
+        "win_probability": 51,
+        "signal": "回避",
+        "analysis": "回撤偏大，注意风险；成交额放大，资金关注度高；综合评分一般，等待确认；20日涨跌-23.09%；20日位置0.0",
+        "history": {
+          "ret_5d": -13.6,
+          "ret_20d": -23.09,
+          "dd_20d": -28.02,
+          "pos_20d": 0.0
+        },
+        "timestamp": "2026-03-19T22:14:42.179897"
+      },
+      {
+        "symbol": "sh601899",
+        "name": "紫金矿业",
+        "price": 32.32,
+        "change_percent": -7.45,
+        "amount_wan": 1735096.93,
+        "amplitude": 5.1,
+        "orderbook_imbalance": 1.27,
+        "win_probability": 51,
+        "signal": "回避",
+        "analysis": "回撤偏大，注意风险；成交额放大，资金关注度高；综合评分一般，等待确认；20日涨跌-18.14%；20日位置0.0",
+        "history": {
+          "ret_5d": -12.05,
+          "ret_20d": -18.14,
+          "dd_20d": -20.73,
+          "pos_20d": 0.0
+        },
+        "timestamp": "2026-03-19T22:14:41.142818"
+      }
+    ]
+  },
+  "risk_factors": [
+    "已自动剔除 ST/*ST、涨停或接近涨停后难成交标的",
+    "已提高流动性要求，但盘中仍需警惕滑点与冲高回落",
+    "控制单票仓位，避免在 8% 以上涨幅位置追高"
+  ]
+}

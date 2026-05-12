@@ -1,0 +1,234 @@
+{
+  "timestamp": "2026-03-11T09:55:39.885362",
+  "market": "A股",
+  "market_stance": "保守买入（Conservative Buy / 小仓位）",
+  "indices": {
+    "sh000001": {
+      "name": "上证指数",
+      "price": 4114.072,
+      "change": -9.065999999999804,
+      "change_percent": -0.22,
+      "volume": 203097049,
+      "amount": 30540550.96
+    },
+    "sz399001": {
+      "name": "深证成指",
+      "price": 14404.218,
+      "change": 50.14500000000044,
+      "change_percent": 0.35,
+      "volume": 22612649402,
+      "amount": 44074739.19
+    },
+    "sz399006": {
+      "name": "创业板指",
+      "price": 3345.321,
+      "change": 39.179999999999836,
+      "change_percent": 1.19,
+      "volume": 7255644664,
+      "amount": 20812563.18
+    }
+  },
+  "universe_size": 5489,
+  "scan_candidates": 800,
+  "lists": {
+    "momentum": [
+      {
+        "symbol": "sh688347",
+        "name": "华虹公司",
+        "price": 127.63,
+        "change_percent": 7.74,
+        "amount_wan": 140010.46,
+        "amplitude": 6.29,
+        "orderbook_imbalance": 53.8,
+        "win_probability": 76,
+        "signal": "买入",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分强，>5% 概率更高；20日涨跌-8.69%；20日位置0.519",
+        "history": {
+          "ret_5d": 11.42,
+          "ret_20d": -8.69,
+          "dd_20d": -18.05,
+          "pos_20d": 0.519
+        },
+        "timestamp": "2026-03-11T09:54:20.980013"
+      },
+      {
+        "symbol": "sz300274",
+        "name": "阳光电源",
+        "price": 165.95,
+        "change_percent": 6.31,
+        "amount_wan": 623228.97,
+        "amplitude": 6.16,
+        "orderbook_imbalance": 0.37,
+        "win_probability": 75,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；卖压偏重；综合评分良好，择机参与；20日涨跌10.7%；20日位置1.0",
+        "history": {
+          "ret_5d": 11.57,
+          "ret_20d": 10.7,
+          "dd_20d": -7.7,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:54:11.966943"
+      },
+      {
+        "symbol": "sh688205",
+        "name": "德科立",
+        "price": 191.06,
+        "change_percent": 5.56,
+        "amount_wan": 126984.63,
+        "amplitude": 8.36,
+        "orderbook_imbalance": 1.24,
+        "win_probability": 73,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；综合评分良好，择机参与；20日涨跌-0.29%；20日位置0.862",
+        "history": {
+          "ret_5d": 6.12,
+          "ret_20d": -0.29,
+          "dd_20d": -18.92,
+          "pos_20d": 0.862
+        },
+        "timestamp": "2026-03-11T09:54:22.763354"
+      },
+      {
+        "symbol": "sz300014",
+        "name": "亿纬锂能",
+        "price": 66.99,
+        "change_percent": 6.37,
+        "amount_wan": 292006.19,
+        "amplitude": 7.89,
+        "orderbook_imbalance": 0.01,
+        "win_probability": 72,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额放大，资金关注度高；卖压偏重；综合评分良好，择机参与；20日涨跌6.1%；20日位置1.0",
+        "history": {
+          "ret_5d": 10.13,
+          "ret_20d": 6.1,
+          "dd_20d": -7.88,
+          "pos_20d": 1.0
+        },
+        "timestamp": "2026-03-11T09:54:13.970598"
+      },
+      {
+        "symbol": "sz002177",
+        "name": "御银股份",
+        "price": 8.92,
+        "change_percent": 6.06,
+        "amount_wan": 93813.16,
+        "amplitude": 9.51,
+        "orderbook_imbalance": 3.57,
+        "win_probability": 72,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；买盘占优；综合评分良好，择机参与；20日涨跌13.68%；20日位置0.572",
+        "history": {
+          "ret_5d": 0.34,
+          "ret_20d": 13.68,
+          "dd_20d": -13.83,
+          "pos_20d": 0.572
+        },
+        "timestamp": "2026-03-11T09:54:27.692659"
+      }
+    ],
+    "reversal": [
+      {
+        "symbol": "sz300450",
+        "name": "先导智能",
+        "price": 52.82,
+        "change_percent": 3.83,
+        "amount_wan": 110001.98,
+        "amplitude": 3.5,
+        "orderbook_imbalance": 3.92,
+        "win_probability": 72,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；买盘占优；综合评分良好，择机参与；20日涨跌-11.95%；20日位置0.303",
+        "history": {
+          "ret_5d": 5.9,
+          "ret_20d": -11.95,
+          "dd_20d": -17.14,
+          "pos_20d": 0.303
+        },
+        "timestamp": "2026-03-11T09:54:24.760693"
+      },
+      {
+        "symbol": "sz002444",
+        "name": "巨星科技",
+        "price": 34.41,
+        "change_percent": 5.39,
+        "amount_wan": 34229.65,
+        "amplitude": 4.17,
+        "orderbook_imbalance": 7.99,
+        "win_probability": 70,
+        "signal": "关注",
+        "analysis": "涨幅>5%，短线动量强；成交额偏低，容量一般；买盘占优；综合评分良好，择机参与；20日涨跌-4.08%；20日位置0.389",
+        "history": {
+          "ret_5d": 4.51,
+          "ret_20d": -4.08,
+          "dd_20d": -13.54,
+          "pos_20d": 0.389
+        },
+        "timestamp": "2026-03-11T09:55:05.363142"
+      },
+      {
+        "symbol": "sz002759",
+        "name": "天际股份",
+        "price": 36.62,
+        "change_percent": 3.92,
+        "amount_wan": 85382.24,
+        "amplitude": 6.47,
+        "orderbook_imbalance": 199.51,
+        "win_probability": 69,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；买盘占优；综合评分良好，择机参与；20日涨跌-5.48%；20日位置0.253",
+        "history": {
+          "ret_5d": 5.29,
+          "ret_20d": -5.48,
+          "dd_20d": -22.95,
+          "pos_20d": 0.253
+        },
+        "timestamp": "2026-03-11T09:54:29.684781"
+      },
+      {
+        "symbol": "sz002149",
+        "name": "西部材料",
+        "price": 50.4,
+        "change_percent": 2.94,
+        "amount_wan": 139951.44,
+        "amplitude": 3.9,
+        "orderbook_imbalance": 0.32,
+        "win_probability": 67,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；卖压偏重；综合评分良好，择机参与；20日涨跌-11.4%；20日位置0.334",
+        "history": {
+          "ret_5d": 6.9,
+          "ret_20d": -11.4,
+          "dd_20d": -17.11,
+          "pos_20d": 0.334
+        },
+        "timestamp": "2026-03-11T09:54:21.102058"
+      },
+      {
+        "symbol": "sz300620",
+        "name": "光库科技",
+        "price": 167.0,
+        "change_percent": 2.42,
+        "amount_wan": 116403.24,
+        "amplitude": 5.28,
+        "orderbook_imbalance": 0.42,
+        "win_probability": 67,
+        "signal": "关注",
+        "analysis": "涨幅2-5%，动量偏强；卖压偏重；综合评分良好，择机参与；20日涨跌-2.14%；20日位置0.393",
+        "history": {
+          "ret_5d": -0.43,
+          "ret_20d": -2.14,
+          "dd_20d": -20.47,
+          "pos_20d": 0.393
+        },
+        "timestamp": "2026-03-11T09:54:23.536690"
+      }
+    ]
+  },
+  "risk_factors": [
+    "已自动剔除 ST/*ST、涨停或接近涨停后难成交标的",
+    "已提高流动性要求，但盘中仍需警惕滑点与冲高回落",
+    "控制单票仓位，避免在 8% 以上涨幅位置追高"
+  ]
+}
